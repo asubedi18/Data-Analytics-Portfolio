@@ -6,6 +6,8 @@ I am an Information Science student at the University of Maryland, College Park,
 
 ## 📁 About This Repository
 This repository collects my academic, personal, and professional data analytics projects. These projects demonstrate my ability to collect, clean, analyze, and visualize data to generate meaningful insights and support business decisions.
+# 🚀 Featured Projects
+
 
 ## 💻 Technical Skills
 - SQL – Database management and data analysis
