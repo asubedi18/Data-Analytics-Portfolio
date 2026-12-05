@@ -10,9 +10,10 @@ This repository collects my academic, personal, and professional data analytics 
 
 Here are some of the projects I have worked on throughout my time in academia and in my own time. These projects have helped me develop my technical and analytical skills while learning how to use data to solve real-world problems. Each project includes a brief description, the tools used, and a link to the full project.
  
- Individual Work
+# Individual Work
+
 • https://github.com/asubedi18/Retail-Analytics-Using-SQL
-Team Collaboration
+# Team Collaboration
 • 
 
 
