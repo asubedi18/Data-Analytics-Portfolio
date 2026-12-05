@@ -7,6 +7,9 @@ I am an Information Science student at the University of Maryland, College Park,
 ## 📁 About This Repository
 This repository collects my academic, personal, and professional data analytics projects. These projects demonstrate my ability to collect, clean, analyze, and visualize data to generate meaningful insights and support business decisions.
 # 🚀 Featured Projects
+Here are some of the projects I have worked on throughout my academic journey and in my own time. These projects have helped me develop my technical and analytical skills while learning how to use data to solve real-world problems. Each project includes a brief description, the tools used, and a link to the full project.
+
+ [View Full Project]https://github.com/asubedi18/Retail-Analytics-Using-SQL
 
 
 ## 💻 Technical Skills
