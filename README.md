@@ -13,10 +13,12 @@ Here are some of the projects I have worked on throughout my time in academia an
 # Individual Projects
 
 • https://github.com/asubedi18/Retail-Analytics-Using-SQL
+
+• https://github.com/asubedi18/Wordle-Style-Game
 # Team Collaboration Projects
 • https://github.com/MattLazcano/Library-Management-System
 
-• https://github.com/asubedi18/Wordle-Style-Game
+
 
 
 ## 💻 Technical Skills
